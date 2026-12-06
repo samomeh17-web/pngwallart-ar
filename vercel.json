@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/ar/70s-retro-floral-mushroom-001", "destination": "/index.html" }
+  ]
+}
